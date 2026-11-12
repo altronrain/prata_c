@@ -131,3 +131,25 @@ outlander history!
 Filthy
 N'wah!
 */
+
+/*
+Вариант с "сокрытием" перевода строки и его восстановлением
+		if (r1 && r2) {
+			char *nl = strchr (r1, '\n');
+			
+
+			if (nl) *nl = '\0'; 
+			
+
+			fputs (r1, stdout);
+			putchar (' ');
+			fputs (r2, stdout);
+			
+
+			if (nl) *nl = '\n'; 
+		}
+		else if (r1)
+			fputs (r1, stdout);
+		else
+			fputs (r2, stdout);
+*/
