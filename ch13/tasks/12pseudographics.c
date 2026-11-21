@@ -85,7 +85,7 @@ int main (void)
 
 
 	if ((fp = fopen (ofile, "w")) == NULL) {
-		fprintf (stderr, "Cannot open file %s for reading.\n", ofile);
+		fprintf (stderr, "Cannot open file %s for writing.\n", ofile);
 		exit (EXIT_FAILURE);
 	}
 
